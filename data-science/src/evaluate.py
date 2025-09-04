@@ -117,7 +117,7 @@ def main(args):
 
     yhat, score = model_evaluation(X_test, y_test, model, args.evaluation_output)
 
-    if args.runner == "CloudRunner":
+    if args.runner == "CloudRunner" or args.runner=="LocalRunner":
         model_promotion(args.model_name, args.evaluation_output, X_test, y_test, yhat, score)
 
 if __name__ == "__main__":
@@ -128,4 +128,4 @@ if __name__ == "__main__":
     print(f"Test data dir: {args.test_data}")
     print(f"Evaluation output: {args.evaluation_output}")
     main(args)
-    mlflow.end_run()    
+    mlflow.end_run()
