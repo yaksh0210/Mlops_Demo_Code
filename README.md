@@ -35,7 +35,7 @@ python evaluate.py \
 + Register Model Fourth 
 
 ```bash
-python register.py \0
+python register.py \
   --model_name coffee-model \
   --model_path outputs/model \
   --evaluation_output outputs/eval \
